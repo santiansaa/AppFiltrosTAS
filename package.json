@@ -1,0 +1,7 @@
+{
+  "name": "filtro-ats",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Analizador de CV contra filtros ATS con Google Gemini",
+  "engines": { "node": ">=18" }
+}
